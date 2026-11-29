@@ -4,11 +4,11 @@ plugins {
 
 android {
     namespace 'com.project.chatbot'
-    compileSdk 34
+    compileSdk 35
 
     defaultConfig {
         applicationId "com.project.chatbot"
-        minSdk 16
+        minSdk 21
         targetSdk 34
         versionCode 1
         versionName "1.0"

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arc-reactor style trigger button. Placeholder vector for the original "unibeam"
+     image, which was never committed; replace it with drawable/unibeam.png if you have it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="125dp"
+    android:height="125dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- outer glow ring -->
+    <path
+        android:fillColor="#3300E5FF"
+        android:pathData="M50,2a48,48 0,1 1,0 96a48,48 0,1 1,0 -96z" />
+    <!-- metal ring -->
+    <path
+        android:fillColor="#FF37474F"
+        android:pathData="M50,10a40,40 0,1 1,0 80a40,40 0,1 1,0 -80z" />
+    <!-- bright ring -->
+    <path
+        android:fillColor="#FF80F7FF"
+        android:pathData="M50,18a32,32 0,1 1,0 64a32,32 0,1 1,0 -64z" />
+    <!-- inner dark ring -->
+    <path
+        android:fillColor="#FF263238"
+        android:pathData="M50,26a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z" />
+    <!-- glowing core -->
+    <path
+        android:fillColor="#FFE0FFFF"
+        android:pathData="M50,34a16,16 0,1 1,0 32a16,16 0,1 1,0 -32z" />
+</vector>
